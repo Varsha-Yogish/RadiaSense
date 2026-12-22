@@ -14,3 +14,4 @@ scipy==1.18.1
 ttach==0.0.3
 opencv-python-headless==5.1.0.95
 scikit-learn==1.9.1
+python-multipart==0.0.20
