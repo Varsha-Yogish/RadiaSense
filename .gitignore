@@ -1,0 +1,29 @@
+﻿.venv/
+venv/
+__pycache__/
+*.py[cod]
+.env
+.env.*
+!.env.example
+node_modules/
+dist/
+.vite/
+dataset/
+*.db
+*.sqlite
+*.sqlite3
+reports/
+.DS_Store
+
+# Exclude the older model checkpoint
+models/radiasense_xray_resnet18.pth
+
+# Local frontend backups
+frontend/src/App_backup.jsx
+frontend/src/App_backup.css
+frontend/src/App_before_updated.jsx
+frontend/src/App_before_updated.css
+
+# Root-level Node files are not used for frontend deployment
+/package.json
+/package-lock.json
